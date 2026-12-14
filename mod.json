@@ -1,0 +1,323 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "zoommod.editorkeys",
+    "name": "Editor Keys",
+    "version": "v1.1.0",
+    "developer": "ZoomMod",
+    "description": "Keybinds for editor actions.",
+    "settings": {
+        "build-mode": {
+            "type": "keybind",
+            "name": "Build Mode",
+            "default": [],
+            "category": "editor"
+        },
+        "edit-mode": {
+            "type": "keybind",
+            "name": "Edit Mode",
+            "default": [],
+            "category": "editor"
+        },
+        "delete-mode": {
+            "type": "keybind",
+            "name": "Delete Mode",
+            "default": [],
+            "category": "editor"
+        },
+        "swipe": {
+            "type": "keybind",
+            "name": "Swipe",
+            "default": [],
+            "category": "editor"
+        },
+        "rotate-toggle": {
+            "type": "keybind",
+            "name": "Rotate Toggle",
+            "default": [],
+            "category": "editor"
+        },
+        "free-move": {
+            "type": "keybind",
+            "name": "Free Move",
+            "default": [],
+            "category": "editor"
+        },
+        "snap": {
+            "type": "keybind",
+            "name": "Snap",
+            "default": [],
+            "category": "editor"
+        },
+        "music": {
+            "type": "keybind",
+            "name": "Play / Stop Music",
+            "default": [
+                "Alt+M"
+            ],
+            "category": "editor"
+        },
+        "playtest": {
+            "type": "keybind",
+            "name": "Play / Stop Level",
+            "default": [
+                "Alt+P"
+            ],
+            "category": "editor"
+        },
+        "pause": {
+            "type": "keybind",
+            "name": "Pause Menu",
+            "default": [],
+            "category": "editor"
+        },
+        "level-settings": {
+            "type": "keybind",
+            "name": "Level Settings",
+            "default": [
+                "Alt+S"
+            ],
+            "category": "editor"
+        },
+        "edit-group": {
+            "type": "keybind",
+            "name": "Edit Group",
+            "default": [
+                "Alt+G"
+            ],
+            "category": "editor"
+        },
+        "edit-object": {
+            "type": "keybind",
+            "name": "Edit Object",
+            "default": [
+                "Alt+E"
+            ],
+            "category": "editor"
+        },
+        "edit-special": {
+            "type": "keybind",
+            "name": "Edit Special",
+            "default": [],
+            "category": "editor"
+        },
+        "edit-color": {
+            "type": "keybind",
+            "name": "Edit Color",
+            "default": [],
+            "category": "editor"
+        },
+        "edit-hsv": {
+            "type": "keybind",
+            "name": "Edit HSV",
+            "default": [],
+            "category": "editor"
+        },
+        "copy": {
+            "type": "keybind",
+            "name": "Copy",
+            "default": [],
+            "category": "editor"
+        },
+        "paste": {
+            "type": "keybind",
+            "name": "Paste",
+            "default": [],
+            "category": "editor"
+        },
+        "duplicate": {
+            "type": "keybind",
+            "name": "Duplicate",
+            "default": [
+                "Alt+D"
+            ],
+            "category": "editor"
+        },
+        "copy-values": {
+            "type": "keybind",
+            "name": "Copy Values",
+            "default": [],
+            "category": "editor"
+        },
+        "paste-state": {
+            "type": "keybind",
+            "name": "Paste State",
+            "default": [],
+            "category": "editor"
+        },
+        "paste-color": {
+            "type": "keybind",
+            "name": "Paste Color",
+            "default": [],
+            "category": "editor"
+        },
+        "delete-selected": {
+            "type": "keybind",
+            "name": "Delete Selected",
+            "default": [],
+            "category": "editor"
+        },
+        "undo": {
+            "type": "keybind",
+            "name": "Undo",
+            "default": [
+                "Alt+U"
+            ],
+            "category": "editor"
+        },
+        "redo": {
+            "type": "keybind",
+            "name": "Redo",
+            "default": [
+                "Alt+R"
+            ],
+            "category": "editor"
+        },
+        "select-all": {
+            "type": "keybind",
+            "name": "Select All",
+            "default": [],
+            "category": "editor"
+        },
+        "select-all-left": {
+            "type": "keybind",
+            "name": "Select All Left",
+            "default": [],
+            "category": "editor"
+        },
+        "select-all-right": {
+            "type": "keybind",
+            "name": "Select All Right",
+            "default": [],
+            "category": "editor"
+        },
+        "deselect": {
+            "type": "keybind",
+            "name": "Deselect All",
+            "default": [
+                "Alt+A"
+            ],
+            "category": "editor"
+        },
+        "group": {
+            "type": "keybind",
+            "name": "Group",
+            "default": [],
+            "category": "editor"
+        },
+        "ungroup": {
+            "type": "keybind",
+            "name": "Ungroup",
+            "default": [],
+            "category": "editor"
+        },
+        "layer-next": {
+            "type": "keybind",
+            "name": "Next Layer",
+            "default": [],
+            "category": "editor"
+        },
+        "layer-prev": {
+            "type": "keybind",
+            "name": "Previous Layer",
+            "default": [],
+            "category": "editor"
+        },
+        "layer-all": {
+            "type": "keybind",
+            "name": "All Layers",
+            "default": [],
+            "category": "editor"
+        },
+        "layer-free": {
+            "type": "keybind",
+            "name": "Next Free Layer",
+            "default": [],
+            "category": "editor"
+        },
+        "layer-lock": {
+            "type": "keybind",
+            "name": "Lock Layer",
+            "default": [],
+            "category": "editor"
+        },
+        "move-left": {
+            "type": "keybind",
+            "name": "Move Left",
+            "default": [],
+            "category": "editor"
+        },
+        "move-right": {
+            "type": "keybind",
+            "name": "Move Right",
+            "default": [],
+            "category": "editor"
+        },
+        "move-up": {
+            "type": "keybind",
+            "name": "Move Up",
+            "default": [],
+            "category": "editor"
+        },
+        "move-down": {
+            "type": "keybind",
+            "name": "Move Down",
+            "default": [],
+            "category": "editor"
+        },
+        "flip-x": {
+            "type": "keybind",
+            "name": "Flip X",
+            "default": [],
+            "category": "editor"
+        },
+        "flip-y": {
+            "type": "keybind",
+            "name": "Flip Y",
+            "default": [],
+            "category": "editor"
+        },
+        "rotate-cw": {
+            "type": "keybind",
+            "name": "Rotate 90 Right",
+            "default": [],
+            "category": "editor"
+        },
+        "rotate-ccw": {
+            "type": "keybind",
+            "name": "Rotate 90 Left",
+            "default": [],
+            "category": "editor"
+        },
+        "rotate-cw45": {
+            "type": "keybind",
+            "name": "Rotate 45 Right",
+            "default": [],
+            "category": "editor"
+        },
+        "rotate-ccw45": {
+            "type": "keybind",
+            "name": "Rotate 45 Left",
+            "default": [],
+            "category": "editor"
+        },
+        "zoom-in": {
+            "type": "keybind",
+            "name": "Zoom In",
+            "default": [
+                "Alt+X"
+            ],
+            "category": "editor"
+        },
+        "zoom-out": {
+            "type": "keybind",
+            "name": "Zoom Out",
+            "default": [
+                "Alt+Z"
+            ],
+            "category": "editor"
+        }
+    }
+}
